@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>വീടിനൊരു സ്ഥലം - വിശ്വസ്തതയോടെ സ്ഥലം കണ്ടെത്താം</title>
+    <meta name="description" content="കേരളത്തിൽ സ്ഥലം വാങ്ങാനും വിൽക്കാനുമുള്ള ലളിതമായ പ്ലാറ്റ്‌ഫോം. നിലമ്പൂർ, മലപ്പുറം.">
+    <link rel="icon" type="image/png" href="assets/images/kerala_land_1.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="site-title">വീടിനൊരു സ്ഥലം</div>
+            <nav class="nav-links">
+                <a href="#home">ഹോം</a>
+                <a href="#portal">ആവശ്യം അറിയിക്കുക</a>
+                <a href="#why-us">ഞങ്ങളെക്കുറിച്ച്</a>
+                <a href="#lands">സ്ഥലങ്ങൾ</a>
+            </nav>
+            <a href="tel:9539166251" class="btn btn-call-header">📞 വിളിക്കുക</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <!-- Background Video (Construction Progressing) -->
+        <video class="hero-video" autoplay muted loop playsinline poster="assets/images/kerala_land_1.png">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-worker-welding-at-a-construction-site-41589-large.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">വീടിനൊരു സ്ഥലം</h1>
+            <p class="hero-subtitle">സ്വപ്നവീട് കണ്ടെത്താം... വിശ്വാസത്തോടെ</p>
+            <a href="#portal" class="btn btn-primary btn-lg">ആവശ്യം സമർപ്പിക്കാം</a>
+        </div>
+    </section>
+
+    <!-- Sliding Contact Bar -->
+    <div class="sliding-contact-bar">
+        <div class="marquee-content">
+            <div class="marquee-item">📞 ഫോൺ നമ്പർ: 9539166251</div>
+            <div class="marquee-item">📍 ഓഫീസ്: നിലമ്പൂർ, മലപ്പുറം</div>
+            <div class="marquee-item">✨ വിശ്വസ്തതയോടെ നിങ്ങളുടെ സ്ഥലം കണ്ടെത്താം</div>
+            <!-- Repeat for loop -->
+            <div class="marquee-item">📞 ഫോൺ നമ്പർ: 9539166251</div>
+            <div class="marquee-item">📍 ഓഫീസ്: നിലമ്പൂർ, മലപ്പുറം</div>
+            <div class="marquee-item">✨ വിശ്വസ്തതയോടെ നിങ്ങളുടെ സ്ഥലം കണ്ടെത്താം</div>
+        </div>
+    </div>
+
+    <!-- Portal Section -->
+    <section class="portal-section" id="portal">
+        <div class="container">
+            <div class="portal-grid">
+                
+                <!-- Left: Lead Form -->
+                <div class="card form-card">
+                    <h2 class="card-title">നിങ്ങളുടെ ആവശ്യം അറിയിക്കൂ</h2>
+                    <p class="card-desc">ആഗ്രഹിക്കുന്ന സ്ഥലത്തിന്റെ വിവരങ്ങൾ നൽകുക</p>
+                    
+                    <form id="leadForm">
+                        <div class="form-group">
+                            <label for="leadName">പേര്</label>
+                            <input type="text" id="leadName" class="form-control" placeholder="പേര് നൽകുക" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="leadPhone">ഫോൺ നമ്പർ</label>
+                            <input type="tel" id="leadPhone" class="form-control" placeholder="ഫോൺ നമ്പർ നൽകുക" required pattern="[0-9]{10}">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="leadLocation">ആഗ്രഹിക്കുന്ന സ്ഥലം (ലൊക്കേഷൻ)</label>
+                            <input type="text" id="leadLocation" class="form-control" placeholder="ഉദാ: നിലമ്പൂർ" required>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">സമർപ്പിക്കുക</button>
+                    </form>
+                </div>
+
+                <!-- Right: Seller Upload Form -->
+                <div class="card form-card">
+                    <h2 class="card-title">വിൽക്കാനുള്ള സ്ഥലം ഉണ്ടോ?</h2>
+                    <p class="card-desc">നിങ്ങളുടെ വസ്തുവിന്റെ വിവരങ്ങളും ചിത്രവും ചേർക്കുക</p>
+                    
+                    <form id="uploadForm">
+                        <!-- File Upload -->
+                        <div class="form-group">
+                            <label>സ്ഥലത്തിന്റെ ഫോട്ടോ:</label>
+                            <div class="upload-box" id="dropzone">
+                                <input type="file" id="uploadFile" class="file-input" accept="image/*" required>
+                                <div class="upload-placeholder" id="dropzoneContent">
+                                    <span class="upload-icon">📷</span>
+                                    <p>ഫോട്ടോ തിരഞ്ഞെടുക്കാൻ ക്ലിക്ക് ചെയ്യുക</p>
+                                </div>
+                                <div class="preview-box hidden" id="previewContainer">
+                                    <img src="" alt="Land Preview" class="image-preview" id="imagePreview">
+                                    <button type="button" class="btn-remove" id="btnRemoveImage">✕</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="uploadLocation">വസ്തുവിന്റെ ലൊക്കേഷൻ</label>
+                            <input type="text" id="uploadLocation" class="form-control" placeholder="ലൊക്കേഷൻ നൽകുക" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="uploadContact">ബന്ധപ്പെടേണ്ട നമ്പർ</label>
+                            <input type="tel" id="uploadContact" class="form-control" placeholder="ഫോൺ നമ്പർ" required pattern="[0-9]{10}">
+                        </div>
+
+                        <button type="submit" class="btn btn-success btn-block">അപ്‌ലോഡ് ചെയ്യുക</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-section" id="why-us">
+        <div class="container">
+            <h2 class="section-title text-center">എന്തുകൊണ്ട് ഞങ്ങൾ?</h2>
+            
+            <div class="why-grid">
+                <div class="why-card">
+                    <h3>🤝 വിശ്വാസം</h3>
+                    <p>സുതാര്യവും സുരക്ഷിതവുമായ ഇടപാടുകൾ മാത്രം ഉറപ്പ് നൽകുന്നു.</p>
+                </div>
+                <div class="why-card">
+                    <h3>🛡️ സുരക്ഷ</h3>
+                    <p>വസ്തുവിന്റെ നിയമപരമായ രേഖകളെല്ലാം കൃത്യമായി പരിശോധിക്കുന്നു.</p>
+                </div>
+                <div class="why-card">
+                    <h3>⚡ വേഗത്തിലുള്ള സേവനം</h3>
+                    <p>രജിസ്ട്രേഷൻ നടപടികൾ വളരെ വേഗത്തിൽ പൂർത്തിയാക്കി നൽകുന്നു.</p>
+                </div>
+                <div class="why-card">
+                    <h3>📍 മികച്ച ലൊക്കേഷൻ</h3>
+                    <p>നിലമ്പൂരിലും സമീപപ്രദേശങ്ങളിലും ഉള്ള പ്രധാനപ്പെട്ട പ്ലോട്ടുകൾ ലഭ്യമാക്കുന്നു.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lands Section -->
+    <section class="lands-section" id="lands">
+        <div class="container">
+            <h2 class="section-title text-center">ലഭ്യമായ സ്ഥലങ്ങൾ</h2>
+            
+            <!-- Grid displaying lands (No Prices) -->
+            <div class="listings-grid" id="listingsGrid">
+                <!-- Javascript will load lands here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Trust Section -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-card">
+                <div class="trust-grid">
+                    <img src="assets/images/happy_family.png" alt="Family" class="trust-img">
+                    <div class="trust-content">
+                        <h2>ഞങ്ങളെ വിശ്വസിച്ചവർ സംസാരിക്കുന്നു</h2>
+                        <p class="trust-quote">
+                            "വീടിനൊരു സ്ഥലം വഴിയാണ് ഞങ്ങൾ നിലമ്പൂരിൽ അനുയോജ്യമായ പ്ലോട്ട് വാങ്ങിയത്. സുരക്ഷിതവും ലളിതവുമായ പർച്ചേസ് അനുഭവം നൽകിയതിന് നന്ദി."
+                        </p>
+                        <p class="trust-author">മഹേഷ് & ശാലിനി (നിലമ്പൂർ)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>വീടിനൊരു സ്ഥലം</h3>
+                    <p>കേരളത്തിൽ സ്ഥലം വാങ്ങാനും വിൽക്കാനുമുള്ള ലളിതമായ റിയൽ എസ്റ്റേറ്റ് പങ്കാളി.</p>
+                    <p>📍 നിലമ്പൂർ ജംഗ്ഷൻ, മലപ്പുറം</p>
+                </div>
+                <div class="footer-col">
+                    <h3>സമ്പർക്കം</h3>
+                    <div class="footer-ctas">
+                        <a href="tel:9539166251" class="footer-btn">📞 വിളിക്കുക (9539166251)</a>
+                        <a href="https://wa.me/919539166251?text=ഹലോ,%20എനിക്ക്%20വസ്തുക്കൾ%20വാങ്ങുന്നതിനെക്കുറിച്ച്%20സംസാരിക്കണം." target="_blank" class="footer-btn btn-wa">💬 വാട്സ്ആപ്പ് ചെയ്യുക</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 വീടിനൊരു സ്ഥലം. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തം.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notifications -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
